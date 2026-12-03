@@ -2,7 +2,7 @@
 
 ### 💻 Junior Full Stack Developer 
 
-I'm a developer based in Spain 🇪🇸, currently working as a **Junior Full Stack Developer Intern at Educa360**, gaining hands-on experience building and maintaining web applications.
+I'm a developer based in Spain 🇪🇸, currently working as a ** Full Stack Developer Intern at Educa360**, gaining hands-on experience building and maintaining web applications.
 
 
 <!--
