@@ -39,6 +39,6 @@ I'm learning **Python**. I'd also like to work with **Java** or **PHP** in a bac
 
 ## Contact
 
-[Portfolio][portfolio] · [LinkedIn](https://www.linkedin.com/in/federico-aguado-anglada/) · [fcaguado@gmail.com](mailto:fcaguado@gmail.com)
+[Portfolio][portfolio] · [Download CV (PDF)](https://fedeaguado.vercel.app/files/Federico_Aguado_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/federico-aguado-anglada/) · [fcaguado@gmail.com](mailto:fcaguado@gmail.com)
 
 [portfolio]: https://fedeaguado.vercel.app/
